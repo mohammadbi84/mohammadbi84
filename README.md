@@ -46,13 +46,6 @@
 </p>
 
 <!-- Current Focus -->
-<h3 align="center">Current Focus</h3>
-
-<p align="center">
-  Backend Development · Database Design · ERP Systems · Web Application Architecture
-</p>
-
-<!-- GitHub -->
 <h3 align="center">Let's Connect</h3>
 
 <p align="center">
@@ -60,6 +53,13 @@
     <img
       src="https://img.shields.io/badge/GitHub-mohammadbi84-181717?style=for-the-badge&logo=github&logoColor=white"
       alt="GitHub Profile"
+    />
+  </a>
+
+  <a href="https://mohammadbi.ir/">
+    <img
+      src="https://img.shields.io/badge/Website-mohammadbi.ir-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white"
+      alt="Personal Website"
     />
   </a>
 </p>
