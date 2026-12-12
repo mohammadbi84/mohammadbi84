@@ -7,7 +7,7 @@
 <!-- Header -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=170&section=header&text=Mohammad%20Babaei&fontSize=42&fontColor=E6EDF3&desc=Laravel%20%26%20Web%20Developer&descSize=18&descAlignY=75&animation=fadeIn"
+    src="https://mohammadbi.ir/assets/profile2-Dghu-Kam.png"
     width="100%"
     alt="Mohammad Babaei - Laravel and Web Developer"
   />
