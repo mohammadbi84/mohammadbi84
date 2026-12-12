@@ -7,9 +7,9 @@
 <!-- Header -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0D1117&amp;height=170&amp;section=header&amp;text=Mohammad%20Babaei&amp;fontSize=42&amp;fontColor=E6EDF3&amp;desc=Laravel%20%26%20Web%20Developer&amp;descSize=18&amp;descAlignY=75&amp;animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0D1117&amp;height=160&amp;section=header&amp;text=Mohammad%20Babaei&amp;fontSize=42&amp;fontColor=E6EDF3"
     width="100%"
-    alt="Mohammad Babaei - Laravel and Web Developer"
+    alt="Mohammad Babaei"
   />
 </p>
 
